@@ -538,6 +538,94 @@ writePrerenderFile(
   })
 );
 
+const detailArticlePrerenders = [
+  {
+    slug: 'benefits-of-qr-labels-for-home-organization',
+    title: 'The Modern Way to Organize: Why QR Codes are the Ultimate Home Storage Hack',
+    desc: 'Tired of digging through endless boxes? Learn how smart QR labels bring digital clarity to your home storage.',
+    image: 'https://www.qrsortable.com/images/qr_storage_benefits1.png',
+    date: '2026-05-10',
+    author: 'Sarah Jenkins, Organization Consultant',
+    summary: 'Using QR code storage labels like QrSortable allows you to virtually peek inside moving boxes, attic storage, and kitchen pantries with instant identification, searchable inventory, and photo documentation.'
+  },
+  {
+    slug: 'the-ultimate-guide-to-stress-free-moving',
+    title: 'Moving House? This Simple Tech Hack Will Save Your Sanity',
+    desc: 'From packing to priority unpacking, here is how professional movers use QR technology to eliminate stress.',
+    image: 'https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&q=80&w=800',
+    date: '2026-05-15',
+    author: 'David Miller, Moving Logistics Specialist',
+    summary: 'Assign color-coded QrSortable QR labels by destination room, log items and photos as you pack, and unpack without opening twenty boxes just to find essentials.'
+  },
+  {
+    slug: 'small-business-inventory-management-qr-codes',
+    title: 'Why Small Businesses are Ditching Spreadsheets for QR Inventory Systems',
+    desc: 'Stop losing track of stock. Discover how affordable QR labels provide enterprise-level inventory control for small teams.',
+    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800',
+    date: '2026-06-01',
+    author: 'Michael Chen, E-commerce Logistics Expert',
+    summary: 'QrSortable helps boutiques, e-commerce startups, and service teams gain real-time stock visibility, track assets, streamline reordering, and collaborate without spreadsheets.'
+  },
+  {
+    slug: 'the-ultimate-guide-to-qr-code-storage-labels',
+    title: 'The Ultimate Guide to QR Code Storage Labels: How to Build a Smart Home Inventory System',
+    desc: 'Stop losing your belongings in unlabeled boxes. Discover how smart QR code storage labels and QRSortable transform home organization, moving, and inventory tracking.',
+    image: 'https://www.qrsortable.com/images/qrsortable_product.png',
+    date: '2026-07-07',
+    author: 'Alex Rivera, Smart Home & Logistics Expert',
+    summary: 'A step-by-step guide to choosing storage containers, applying durable QR labels, scanning to log items and photos, and locating stored belongings in seconds across home, garage, moving, and small business workflows.'
+  }
+];
+
+for (const art of detailArticlePrerenders) {
+  const artUrl = `https://www.qrsortable.com/articles/${art.slug}`;
+  writePrerenderFile(
+    `articles/${art.slug}.html`,
+    buildPageHtml({
+      routePath: `/articles/${art.slug}`,
+      title: `${art.title} | QrSortable`,
+      description: art.desc,
+      ogType: 'article',
+      ogImage: art.image,
+      schemas: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.qrsortable.com' },
+            { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://www.qrsortable.com/articles' },
+            { '@type': 'ListItem', position: 3, name: art.title, item: artUrl }
+          ]
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BlogPosting',
+          headline: art.title,
+          image: [art.image],
+          datePublished: art.date,
+          author: [{ '@type': 'Person', name: art.author }],
+          publisher: {
+            '@type': 'Organization',
+            name: 'QrSortable',
+            logo: { '@type': 'ImageObject', url: BRAND_LOGO }
+          },
+          description: art.desc
+        }
+      ],
+      bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
+        <nav aria-label="Breadcrumb" style="margin-bottom: 1.5rem; font-size: 0.9rem;">
+          <a href="https://www.qrsortable.com/">Home</a> / <a href="https://www.qrsortable.com/articles">Articles</a>
+        </nav>
+        <article>
+          <h1>${escapeHtml(art.title)}</h1>
+          <p>${escapeHtml(art.desc)}</p>
+          <p>${escapeHtml(art.summary)}</p>
+        </article>
+      </main>`
+    })
+  );
+}
+
 writePrerenderFile(
   'articles.html',
   buildPageHtml({

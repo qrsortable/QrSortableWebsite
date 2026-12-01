@@ -193,13 +193,16 @@ export const Home: React.FC = () => {
                 "item": {
                   "@type": "Product",
                   "name": "Standard Pack (48 Barcode Labels)",
+                  "description": "Keep home, storage, or moving items organized with ease. 48 unique black waterproof Code-128 barcode labels linked to the QrSortable app.",
+                  "image": "https://lh3.googleusercontent.com/d/15PXsmikKti6F-BT7tfpcVlx7bqA0qfnE",
                   "url": "https://www.qrsortable.com/product/starter-pack",
                   "brand": { "@type": "Brand", "name": "QrSortable" },
                   "offers": {
                     "@type": "Offer",
                     "price": "14.99",
                     "priceCurrency": "EUR",
-                    "availability": "https://schema.org/InStock"
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://www.qrsortable.com/product/starter-pack"
                   }
                 }
               },
@@ -209,13 +212,16 @@ export const Home: React.FC = () => {
                 "item": {
                   "@type": "Product",
                   "name": "Standard Pack (48 QR Labels)",
+                  "description": "A multi-purpose organization kit for home, storage, or moving. 48 unique color-coded waterproof QR storage labels.",
+                  "image": "https://lh3.googleusercontent.com/d/1KMkk7zFMkMXXF40zllqPNOZASgT39GRd",
                   "url": "https://www.qrsortable.com/product/pro-pack",
                   "brand": { "@type": "Brand", "name": "QrSortable" },
                   "offers": {
                     "@type": "Offer",
                     "price": "14.99",
                     "priceCurrency": "EUR",
-                    "availability": "https://schema.org/InStock"
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://www.qrsortable.com/product/pro-pack"
                   }
                 }
               },
@@ -225,13 +231,16 @@ export const Home: React.FC = () => {
                 "item": {
                   "@type": "Product",
                   "name": "Large Pack (100 QR Labels)",
+                  "description": "Ideal for small businesses, large estates, or professional organizers. 100 heavy-duty waterproof QR labels.",
+                  "image": "https://lh3.googleusercontent.com/d/12dbFsmeQOr3HmTM4CZB375zZv2JxXVSW",
                   "url": "https://www.qrsortable.com/product/business-pack",
                   "brand": { "@type": "Brand", "name": "QrSortable" },
                   "offers": {
                     "@type": "Offer",
                     "price": "29.99",
                     "priceCurrency": "EUR",
-                    "availability": "https://schema.org/InStock"
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://www.qrsortable.com/product/business-pack"
                   }
                 }
               }

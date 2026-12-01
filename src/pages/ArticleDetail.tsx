@@ -78,7 +78,7 @@ export const ArticleDetail: React.FC = () => {
   return (
     <div className="min-h-screen bg-white flex flex-col">
       <Helmet htmlAttributes={{ lang: language.toLowerCase() }}>
-        <title>{title} | QrSortable</title>
+        <title>{`${title} | QrSortable`}</title>
         <meta name="description" content={article.excerpt[language as keyof typeof article.excerpt]} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <meta property="og:title" content={title} />

@@ -135,7 +135,7 @@ export const SmartQrStorageBinsArticle: React.FC = () => {
   return (
     <div className="min-h-screen bg-white flex flex-col font-sans">
       <Helmet htmlAttributes={{ lang: language.toLowerCase() }}>
-        <title>{titleText} | QrSortable</title>
+        <title>{`${titleText} | QrSortable`}</title>
         <meta name="description" content={metaDescriptionText} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         

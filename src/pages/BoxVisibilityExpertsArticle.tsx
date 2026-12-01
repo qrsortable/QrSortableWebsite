@@ -242,7 +242,7 @@ export const BoxVisibilityExpertsArticle: React.FC = () => {
   return (
     <div className="min-h-screen bg-white text-gray-900 flex flex-col font-sans">
       <Helmet htmlAttributes={{ lang: language.toLowerCase() }}>
-        <title>{art.seoTitle} | QrSortable</title>
+        <title>{`${art.seoTitle} | QrSortable`}</title>
         <meta name="description" content={art.seoDesc} />
         <meta name="keywords" content={art.seoKeywords} />
         <meta name="author" content="QrSortable Team" />
