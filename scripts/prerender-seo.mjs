@@ -238,7 +238,7 @@ writePrerenderFile(
         url: labelStudioUrl,
         inLanguage: 'en',
         isPartOf: { '@type': 'WebSite', name: 'QrSortable', url: 'https://www.qrsortable.com/' },
-        mainEntity: { '@type': 'Product', name: 'Instant PDF Label Sheets (QR & Barcodes)' },
+        mainEntity: { '@id': `${labelStudioUrl}#product` },
         speakable: {
           '@type': 'SpeakableSpecification',
           cssSelector: ['#studio-hero-title', '#studio-summary', '#studio-specs', '#faq-section']
@@ -262,6 +262,7 @@ writePrerenderFile(
       {
         '@context': 'https://schema.org',
         '@type': 'Product',
+        '@id': `${labelStudioUrl}#product`,
         name: 'Instant PDF Label Sheets (QR & Barcodes)',
         sku: 'QRS-PDF-LABELS',
         category: 'Office Supplies > Labels & Tags > Printable Label Sheets',

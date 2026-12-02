@@ -923,6 +923,7 @@ export const QrCodeGeneratorStorage: React.FC = () => {
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "Product",
+    "@id": "https://www.qrsortable.com/features/qr-code-generator-storage#product",
     "name": DIGITAL_PDF_FEEDBACK_PRODUCT_NAME,
     "sku": "QRS-PDF-LABELS",
     "category": "Office Supplies > Labels & Tags > Printable Label Sheets",
@@ -978,7 +979,7 @@ export const QrCodeGeneratorStorage: React.FC = () => {
     "url": "https://www.qrsortable.com/features/qr-code-generator-storage",
     "inLanguage": language.toLowerCase(),
     "isPartOf": { "@type": "WebSite", "name": "QrSortable", "url": "https://www.qrsortable.com/" },
-    "mainEntity": { "@type": "Product", "name": DIGITAL_PDF_FEEDBACK_PRODUCT_NAME },
+    "mainEntity": { "@id": "https://www.qrsortable.com/features/qr-code-generator-storage#product" },
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": ["#studio-hero-title", "#studio-summary", "#studio-specs", "#faq-section"]
