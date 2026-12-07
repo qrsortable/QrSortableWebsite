@@ -352,7 +352,9 @@ export const BoxVisibilityExpertsArticle: React.FC = () => {
               url: 'https://www.qrsortable.com',
               logo: {
                 '@type': 'ImageObject',
-                url: 'https://www.qrsortable.com/images/qrsortable_product.png'
+                url: 'https://www.qrsortable.com/images/qrsortable-logo-512.png',
+                width: 512,
+                height: 512
               }
             },
             about: ['inventory labeling', 'QR code inventory', 'warehouse efficiency', 'box visibility'],

@@ -139,7 +139,9 @@ export const ArticleDetail: React.FC = () => {
               "name": "QrSortable",
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://www.qrsortable.com/images/qrsortable_product.png"
+                "url": "https://www.qrsortable.com/images/qrsortable-logo-512.png",
+                "width": 512,
+                "height": 512
               }
             },
             "description": article.excerpt[language as keyof typeof article.excerpt]

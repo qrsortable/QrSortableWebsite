@@ -32,6 +32,7 @@ export const Articles: React.FC = () => {
       <Helmet htmlAttributes={{ lang: language.toLowerCase() }}>
         <title>{t('articles', 'seoTitle')}</title>
         <meta name="description" content={t('articles', 'seoDesc')} />
+        <meta name="robots" content="index, follow" />
         <meta property="og:title" content={t('articles', 'seoTitle')} />
         <meta property="og:description" content={t('articles', 'seoDesc')} />
         <meta property="og:image" content="https://www.qrsortable.com/images/qr_box_scanner_illustration.png" />
@@ -60,7 +61,9 @@ export const Articles: React.FC = () => {
               "name": "QrSortable",
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://www.qrsortable.com/images/qrsortable_product.png"
+                "url": "https://www.qrsortable.com/images/qrsortable-logo-512.png",
+                "width": 512,
+                "height": 512
               }
             }
           })}

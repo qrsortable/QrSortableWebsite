@@ -3,6 +3,11 @@
 > QrSortable provides smart, color-coded QR and Code-128 barcode storage labels alongside a multilingual companion app (English, German, French, Spanish) that link physical boxes, storage bins, moving cartons, equipment cases, and inventory assets to searchable digital records containing high-resolution photos, item lists, remarks, categories, and storage locations.
 
 Website: https://www.qrsortable.com/
+Official Brand Logo (512×512 PNG): https://www.qrsortable.com/images/qrsortable-logo-512.png
+Official Brand Logo (SVG): https://www.qrsortable.com/favicon.svg
+Official System & Product Photo: https://www.qrsortable.com/images/qrsortable_product.png
+Official PDF Studio & Sheet Photo: https://www.qrsortable.com/images/feature_codegenerated.png
+Official App Screenshots: https://www.qrsortable.com/images/app_preview_grid.png , https://www.qrsortable.com/images/app_add_item_detail.png
 App Download (iOS & Android): https://www.qrsortable.com/get-the-app
 Interactive PDF Studio: https://www.qrsortable.com/features/qr-code-generator-storage (Markdown: https://www.qrsortable.com/features/qr-code-generator-storage.md)
 Articles & Guides: https://www.qrsortable.com/articles

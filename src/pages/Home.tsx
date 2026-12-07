@@ -58,7 +58,17 @@ export const Home: React.FC = () => {
             "@type": "Organization",
             "name": "QrSortable",
             "url": "https://www.qrsortable.com",
-            "logo": "https://www.qrsortable.com/images/qrsortable_product.png",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.qrsortable.com/images/qrsortable-logo-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": [
+              "https://www.qrsortable.com/images/qrsortable_product.png",
+              "https://www.qrsortable.com/images/feature_codegenerated.png",
+              "https://www.qrsortable.com/images/app_preview_grid.png"
+            ],
             "sameAs": [
               "https://x.com/QrSortable",
               "https://www.facebook.com/share/14iQCiz7hCH/",

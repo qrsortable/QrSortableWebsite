@@ -51,7 +51,13 @@ export const ReturnPolicy: React.FC = () => {
             "publisher": {
               "@type": "Organization",
               "name": "QrSortable",
-              "url": "https://www.qrsortable.com"
+              "url": "https://www.qrsortable.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.qrsortable.com/images/qrsortable-logo-512.png",
+                "width": 512,
+                "height": 512
+              }
             }
           })}
         </script>

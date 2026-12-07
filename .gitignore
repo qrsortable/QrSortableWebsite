@@ -22,4 +22,19 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-public/assets/aistudio
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Build & tool caches
+.vite
+.cache
+*.tmp
+*.bak
+
+# AI Studio internal workspace files & uploaded chat screenshots
+.aistudio/
+public/assets/aistudio/
+

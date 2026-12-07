@@ -18,7 +18,8 @@ const assetTags = [
   ...(builtHtml.match(/<link\s+rel="stylesheet"[^>]*>/g) || [])
 ].join('\n    ');
 
-const BRAND_LOGO = 'https://www.qrsortable.com/images/qrsortable_product.png';
+const BRAND_LOGO = 'https://www.qrsortable.com/images/qrsortable-logo-512.png';
+const BRAND_PRODUCT_IMAGE = 'https://www.qrsortable.com/images/qrsortable_product.png';
 
 function escapeHtml(str) {
   return String(str)
@@ -34,7 +35,7 @@ function buildPageHtml({
   description,
   keywords,
   ogType = 'website',
-  ogImage = BRAND_LOGO,
+  ogImage = BRAND_PRODUCT_IMAGE,
   extraHead = '',
   schemas = [],
   bodyHtml
@@ -47,6 +48,13 @@ function buildPageHtml({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#1a1a1a" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
     ${keywords ? `<meta name="keywords" content="${escapeHtml(keywords)}" />` : ''}
@@ -688,3 +696,183 @@ writePrerenderFile(
     </main>`
   })
 );
+
+// 5. Remaining Feature Pages & Core Info Pages
+const additionalFeaturePrerenders = [
+  {
+    slug: 'qr-code-inventory-preview',
+    title: 'QR Code Inventory Preview App | See What’s Inside Every Box',
+    desc: 'Scan a QR code and preview what is inside your storage boxes, moving boxes, or bins. QrSortable shows item photos, names, remarks, and box details on your phone.',
+    image: 'https://www.qrsortable.com/images/feature_inventory_preview.png',
+    h1: 'QR Code Inventory Preview: See What’s Inside Every Box',
+    summary: 'Scan any QrSortable QR label with your smartphone to inspect item photos, names, remarks, quantities, and box locations without opening taped boxes or sealed bins.'
+  },
+  {
+    slug: 'moving-box-organizer',
+    title: 'Moving Box Organizer App | Move Items Between Boxes Easily',
+    desc: 'Organize moving boxes with QrSortable. Move items between boxes, update your digital inventory, and track item photos, names, remarks, and box codes from your phone.',
+    image: 'https://www.qrsortable.com/images/feature_moving_box.png',
+    h1: 'Moving Box Organizer App for Stress-Free Moves',
+    summary: 'Pack by room, move items digitally between boxes as plans change, and pinpoint essentials immediately upon arrival using QrSortable moving box labels.'
+  },
+  {
+    slug: 'shared-inventory-management',
+    title: 'Shared Inventory Management App | Share Box Inventory Across Devices',
+    desc: 'Share your QrSortable inventory with trusted family members or team members. Use MultiuserID sync to view and update shared boxes, items, photos, locations, and storage details across devices.',
+    image: 'https://www.qrsortable.com/images/feature_shared_inventory.png',
+    h1: 'Shared Inventory Management with MultiuserID Sync',
+    summary: 'Collaborate across households and small teams by sharing your box inventory via MultiuserID so everyone can scan, search, and update stored items in real time.'
+  },
+  {
+    slug: 'multilingual-inventory-app',
+    title: 'Multilingual Inventory App | Organize Storage in Your Language',
+    desc: 'Use QrSortable in English, German, French, or Spanish to organize boxes, storage bins, moving inventory, and shared household items with QR code labels.',
+    image: BRAND_PRODUCT_IMAGE,
+    h1: 'Multilingual Inventory App (English, German, French & Spanish)',
+    summary: 'Switch seamlessly between English, German, French, and Spanish so every family member or teammate can organize boxes and search storage items in their preferred language.'
+  },
+  {
+    slug: 'secure-inventory-tracking',
+    title: 'Secure Inventory Tracking App | Private QR Code Storage Records',
+    desc: 'Track storage boxes, documents, valuables, and moving inventory with QrSortable. Keep item details in a digital inventory and share access only with trusted users.',
+    image: BRAND_PRODUCT_IMAGE,
+    h1: 'Secure & Private QR Code Inventory Tracking',
+    summary: 'Keep box contents private from outside eyes—only trusted QrSortable app users with your MultiuserID can view photos, notes, and item records behind encrypted codes.'
+  },
+  {
+    slug: 'no-account-needed',
+    title: 'No Account Needed Inventory App | Start Organizing with QrSortable',
+    desc: 'Use QrSortable without creating an account for regular inventory. Scan QR code labels, create boxes, add items, photos, remarks, and search your storage quickly.',
+    image: BRAND_PRODUCT_IMAGE,
+    h1: 'No Account Needed — Start Organizing Immediately',
+    summary: 'Download QrSortable and begin scanning QR labels, logging box contents, and searching your storage right away without mandatory sign-up walls.'
+  },
+  {
+    slug: 'support-team',
+    title: 'Support Team | QrSortable Help for Labels and App Setup',
+    desc: 'Need help with QrSortable? Contact the Support Team for QR code label setup, scanning help, PDF downloads, orders, Multi-User Sharing, Moving Mode, and troubleshooting.',
+    image: BRAND_PRODUCT_IMAGE,
+    h1: 'QrSortable Support Team & Help Center',
+    summary: 'Get fast assistance from our team in Rohrbach, Germany for waterproof label orders, printable PDF sheets, Multi-User Sharing, Moving Mode, and app troubleshooting.'
+  }
+];
+
+for (const feat of additionalFeaturePrerenders) {
+  const featUrl = `https://www.qrsortable.com/features/${feat.slug}`;
+  writePrerenderFile(
+    `features/${feat.slug}.html`,
+    buildPageHtml({
+      routePath: `/features/${feat.slug}`,
+      title: feat.title,
+      description: feat.desc,
+      ogType: 'article',
+      ogImage: feat.image,
+      schemas: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.qrsortable.com/' },
+            { '@type': 'ListItem', position: 2, name: 'Features', item: 'https://www.qrsortable.com/#features' },
+            { '@type': 'ListItem', position: 3, name: feat.h1, item: featUrl }
+          ]
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: feat.title,
+          description: feat.desc,
+          url: featUrl,
+          inLanguage: 'en',
+          publisher: {
+            '@type': 'Organization',
+            name: 'QrSortable',
+            url: 'https://www.qrsortable.com',
+            logo: { '@type': 'ImageObject', url: BRAND_LOGO, width: 512, height: 512 }
+          }
+        }
+      ],
+      bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
+        <nav aria-label="Breadcrumb" style="margin-bottom: 1.5rem; font-size: 0.9rem;">
+          <a href="https://www.qrsortable.com/">Home</a> / <a href="https://www.qrsortable.com/#features">Features</a>
+        </nav>
+        <h1>${escapeHtml(feat.h1)}</h1>
+        <p>${escapeHtml(feat.summary)}</p>
+        <p><a href="https://www.qrsortable.com/get-the-app">Download QrSortable</a> · <a href="https://www.qrsortable.com/features/qr-code-generator-storage">Instant PDF Label Sheets</a></p>
+      </main>`
+    })
+  );
+}
+
+writePrerenderFile(
+  'contact.html',
+  buildPageHtml({
+    routePath: '/contact',
+    title: 'Contact Us | QrSortable',
+    description: "We're here to help. Reach out to us for support, feedback, or business inquiries.",
+    schemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ContactPage',
+        name: 'Contact Us | QrSortable',
+        url: 'https://www.qrsortable.com/contact',
+        publisher: {
+          '@type': 'Organization',
+          name: 'QrSortable',
+          url: 'https://www.qrsortable.com',
+          logo: { '@type': 'ImageObject', url: BRAND_LOGO, width: 512, height: 512 },
+          email: 'support@qrsortable.com'
+        }
+      }
+    ],
+    bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
+      <h1>Contact QrSortable</h1>
+      <p>Have questions about QR storage labels, PDF sheets, or bulk orders? Reach our team in Rohrbach, Germany at <a href="mailto:support@qrsortable.com">support@qrsortable.com</a>.</p>
+    </main>`
+  })
+);
+
+writePrerenderFile(
+  'privacy.html',
+  buildPageHtml({
+    routePath: '/privacy',
+    title: 'Privacy Policy | QrSortable',
+    description: 'We collect information you provide directly to us when you make a purchase, leave feedback, or contact us.',
+    schemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: 'Privacy Policy | QrSortable',
+        url: 'https://www.qrsortable.com/privacy',
+        inLanguage: 'en'
+      }
+    ],
+    bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
+      <h1>Privacy Policy</h1>
+      <p>QrSortable respects your privacy. Order and support data is used solely to fulfill orders and support your storage inventory tools.</p>
+    </main>`
+  })
+);
+
+writePrerenderFile(
+  'terms.html',
+  buildPageHtml({
+    routePath: '/terms',
+    title: 'Terms of Service | QrSortable',
+    description: 'By using our website and products, you agree to these terms. Please read them carefully.',
+    schemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: 'Terms of Service | QrSortable',
+        url: 'https://www.qrsortable.com/terms',
+        inLanguage: 'en'
+      }
+    ],
+    bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
+      <h1>Terms of Service</h1>
+      <p>Read the terms governing use of QrSortable physical label packs, printable PDF label sheets, website, and mobile inventory apps.</p>
+    </main>`
+  })
+);
+

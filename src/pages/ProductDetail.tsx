@@ -36,9 +36,17 @@ export const ProductDetail: React.FC = () => {
       <Helmet htmlAttributes={{ lang: language.toLowerCase() }}>
         <title>{`${localized.name || product.name} - QrSortable`}</title>
         <meta name="description" content={localized.description || product.description} />
+        <meta name="robots" content="index, follow" />
+        <meta property="og:type" content="product" />
+        <meta property="og:site_name" content="QrSortable" />
+        <meta property="og:url" content={`https://www.qrsortable.com/product/${product.id}${language !== 'EN' ? `?lang=${language.toLowerCase()}` : ''}`} />
         <meta property="og:title" content={`${localized.name || product.name} - QrSortable`} />
         <meta property="og:description" content={localized.description || product.description} />
         <meta property="og:image" content={product.image} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${localized.name || product.name} - QrSortable`} />
+        <meta name="twitter:description" content={localized.description || product.description} />
+        <meta name="twitter:image" content={product.image} />
         <link rel="alternate" hrefLang="en" href={`https://www.qrsortable.com/product/${product.id}`} />
         <link rel="alternate" hrefLang="de" href={`https://www.qrsortable.com/product/${product.id}?lang=de`} />
         <link rel="alternate" hrefLang="fr" href={`https://www.qrsortable.com/product/${product.id}?lang=fr`} />

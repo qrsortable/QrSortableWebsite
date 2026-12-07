@@ -38,6 +38,14 @@
 - [Start Without an Account](https://www.qrsortable.com/features/no-account-needed)
 - [Inventory Support Team](https://www.qrsortable.com/features/support-team)
 
+## Official Brand Logo & Photos
+
+- [QrSortable Brand Logo (PNG 512×512)](https://www.qrsortable.com/images/qrsortable-logo-512.png) ([SVG](https://www.qrsortable.com/favicon.svg))
+- [QrSortable Complete System & Label Photo](https://www.qrsortable.com/images/qrsortable_product.png)
+- [Instant PDF Label Studio Sheet Preview](https://www.qrsortable.com/images/feature_codegenerated.png)
+- [Mobile App Box Grid Overview](https://www.qrsortable.com/images/app_preview_grid.png)
+- [Mobile App Item & Photo Logging](https://www.qrsortable.com/images/app_add_item_detail.png)
+
 ## Full AI Search Context
 
-- [LLMs Full Text](https://www.qrsortable.com/llms-full.txt) - Complete structured knowledge base, full SKU catalog, shipping rates, and expert research for AI search engines.
+- [LLMs Full Text](https://www.qrsortable.com/llms-full.txt) - Complete structured knowledge base, full SKU catalog, shipping rates, official brand imagery, and expert research for AI search engines.
