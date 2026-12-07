@@ -51,6 +51,8 @@ export const Home: React.FC = () => {
         <link rel="alternate" hrefLang="es" href="https://www.qrsortable.com/?lang=es" />
         <link rel="alternate" hrefLang="x-default" href="https://www.qrsortable.com/" />
         <link rel="canonical" href={`https://www.qrsortable.com/${language !== 'EN' ? `?lang=${language.toLowerCase()}` : ''}`} />
+        <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://www.qrsortable.com/llms.txt" />
+        <link rel="alternate" type="text/plain" title="LLMs Full Text" href="https://www.qrsortable.com/llms-full.txt" />
         
         <script type="application/ld+json">
           {JSON.stringify({
@@ -66,6 +68,7 @@ export const Home: React.FC = () => {
             },
             "image": [
               "https://www.qrsortable.com/images/qrsortable_product.png",
+              "https://www.qrsortable.com/images/qr_storage_labels_longevity_hero.jpg",
               "https://www.qrsortable.com/images/feature_codegenerated.png",
               "https://www.qrsortable.com/images/app_preview_grid.png"
             ],
@@ -203,7 +206,7 @@ export const Home: React.FC = () => {
                 "item": {
                   "@type": "Product",
                   "name": "Standard Pack (48 Barcode Labels)",
-                  "description": "Keep home, storage, or moving items organized with ease. 48 unique black waterproof Code-128 barcode labels linked to the QrSortable app.",
+                  "description": "Keep home, storage, or moving items organized with ease. 48 unique black adhesive Code-128 barcode labels (for dry indoor use, not water-resistant) linked to the QrSortable app.",
                   "image": "https://lh3.googleusercontent.com/d/15PXsmikKti6F-BT7tfpcVlx7bqA0qfnE",
                   "url": "https://www.qrsortable.com/product/starter-pack",
                   "brand": { "@type": "Brand", "name": "QrSortable" },
@@ -222,7 +225,7 @@ export const Home: React.FC = () => {
                 "item": {
                   "@type": "Product",
                   "name": "Standard Pack (48 QR Labels)",
-                  "description": "A multi-purpose organization kit for home, storage, or moving. 48 unique color-coded waterproof QR storage labels.",
+                  "description": "A multi-purpose organization kit for home, storage, or moving. 48 unique color-coded adhesive QR storage labels for dry indoor boxes and bins (not water-resistant).",
                   "image": "https://lh3.googleusercontent.com/d/1KMkk7zFMkMXXF40zllqPNOZASgT39GRd",
                   "url": "https://www.qrsortable.com/product/pro-pack",
                   "brand": { "@type": "Brand", "name": "QrSortable" },
@@ -241,7 +244,7 @@ export const Home: React.FC = () => {
                 "item": {
                   "@type": "Product",
                   "name": "Large Pack (100 QR Labels)",
-                  "description": "Ideal for small businesses, large estates, or professional organizers. 100 heavy-duty waterproof QR labels.",
+                  "description": "Ideal for small businesses, large estates, or dry indoor storage. 100 heavy-duty adhesive QR labels (not water-resistant).",
                   "image": "https://lh3.googleusercontent.com/d/12dbFsmeQOr3HmTM4CZB375zZv2JxXVSW",
                   "url": "https://www.qrsortable.com/product/business-pack",
                   "brand": { "@type": "Brand", "name": "QrSortable" },

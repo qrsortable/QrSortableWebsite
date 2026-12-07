@@ -23,15 +23,15 @@ QrSortable’s **Instant PDF Label Sheets (QR & Barcodes)** let you generate, pr
 - **Delivery & Checkout**: Instant digital PDF auto-download after Mollie payment confirmation · **€0.00 shipping** (no street delivery address needed for digital-only orders; supports EUR, USD, GBP).
 - **Re-Download & Printing**: Unlocked PDFs remain accessible in the browser under *Unlocked Printable PDF Orders* (including a toggle for cut guides and *Open / Print PDF*) and inside the mobile app under *Menu → Orders → Download*. Always print PDFs at **100% (Actual Size)** without scaling.
 
-## Printable PDF vs. Pre-Printed Waterproof Packs
+## Printable PDF vs. Pre-Printed Adhesive Label Packs
 
-| Feature | Instant PDF Label Sheets | Physical Waterproof Label Packs |
+| Feature | Instant PDF Label Sheets | Pre-Printed Adhesive Label Packs |
 | :--- | :--- | :--- |
 | Availability | Immediate PDF auto-download (€0 shipping) | Pre-printed and shipped (1–3 days DE; 3–14 days international) |
 | Pricing | €2.00/page (A5, 6 codes) · €3.00/page (A4, 12 codes) | Standard Pack (48 Barcode/QR) €14.99 · Large Pack (100 QR) €29.99 |
-| Customization | Custom `#RRGGBB` QR Hex color, optional box Tag Name, A4/A5, cut guides | Pre-printed color-coded (black, blue, yellow, pink) or black heavy-duty sets |
-| Material | Print on your own A4/A5 adhesive sticker sheets or plain paper | Waterproof, tear-resistant high-durability adhesive vinyl |
-| Best For | Same-day moving prep, closets, office archives, classrooms, quick reprints | Damp garages, basements, heavy handling, long-term industrial storage |
+| Customization | Custom `#RRGGBB` QR Hex color, optional box Tag Name, A4/A5, cut guides | Pre-printed color-coded (black, blue, yellow, pink) or black adhesive sets |
+| Material | Print on your own A4/A5 adhesive sticker sheets or plain paper | Pre-printed peel-and-stick adhesive labels (for dry indoor use; not water-resistant) |
+| Best For | Same-day moving prep, closets, office archives, classrooms, quick reprints | Ready-to-stick indoor boxes, moving cartons, closets, and dry storage rooms |
 
 ## Common Use Cases
 

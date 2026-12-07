@@ -70,7 +70,11 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
     try {
       const url = new URL(window.location.href);
-      url.searchParams.set('lang', upperLang.toLowerCase());
+      if (upperLang === 'EN') {
+        url.searchParams.delete('lang');
+      } else {
+        url.searchParams.set('lang', upperLang.toLowerCase());
+      }
       window.history.replaceState(null, '', url.pathname + url.search + url.hash);
     } catch (e) {}
   };

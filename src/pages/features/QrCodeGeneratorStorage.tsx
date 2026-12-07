@@ -104,9 +104,9 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
     vsCol2Bullet1: "Ready to use without home printing",
     vsCol2Bullet2: "Designed for stronger durability",
     vsCol2Bullet3: "Better for long-term storage and repeated handling",
-    vsCol2Bullet4: "Useful for garages, basements, storage rooms, and busy workspaces",
-    vsCol2Bullet5: "A good choice when labels need to withstand more frequent use",
-    vsCol2Bullet6: "Made of high-quality, tear-resistant, and water-resistant materials",
+    vsCol2Bullet4: "Useful for dry garages, closets, storage rooms, moving boxes, and busy indoor workspaces",
+    vsCol2Bullet5: "Strong adhesive backing (not water-resistant — keep dry or shield in damp spaces)",
+    vsCol2Bullet6: "Made of thick, pre-printed adhesive sticker stock ready to peel and stick",
     bestUsesTitle: "Best Uses for QR Code Generator for Storage",
     bestUsesIntro: "Use QrSortable’s QR Code Generator for Storage for:",
     bestUsesList: [
@@ -186,7 +186,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "Can I use generated QR labels for long-term storage?",
-        a: "Yes. Printable QR and barcode labels work great for closets, attics, and storage rooms. For damp garages, heavy handling, or outdoor exposure, our pre-printed waterproof Premium Physical Label Packs offer extra durability."
+        a: "Yes. Both printable PDF sheets and our pre-printed Premium Physical Label Packs use adhesive backing designed for clean, dry indoor surfaces such as closets, shelves, offices, and storage rooms. Since the labels are adhesive but not water-resistant, keep containers in dry conditions or cover labels with clear protective packing tape if stored in damp areas."
       },
       {
         q: "Can I re-download my generated PDF later?",
@@ -194,7 +194,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "What is the difference between printed labels and premium label packs?",
-        a: "Printable PDFs let you start right away at home or the office with your own printer in A4 or A5 format. Premium physical label packs arrive pre-printed on tear-resistant, water-resistant material built for heavy, long-term handling."
+        a: "Printable PDFs let you start right away at home or the office with your own printer in A4 or A5 format. Premium physical label packs arrive pre-printed on durable, peel-and-stick adhesive sheets (not water-resistant) so you can label dry boxes and bins immediately without printing."
       },
       {
         q: "What information can I store after scanning a generated label?",
@@ -311,9 +311,9 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
     vsCol2Bullet1: "Sofort einsatzbereit ohne Drucken zu Hause",
     vsCol2Bullet2: "Ausgelegt für stärkere Haltbarkeit",
     vsCol2Bullet3: "Besser für Langzeitlagerung und wiederholte Handhabung",
-    vsCol2Bullet4: "Nützlich für Garagen, Keller, Lagerräume und geschäftige Arbeitsbereiche",
-    vsCol2Bullet5: "Eine gute Wahl, wenn Etiketten einer häufigeren Nutzung standhalten müssen",
-    vsCol2Bullet6: "Hergestellt aus hochwertigen, reißfesten und wasserabweisenden Materialien",
+    vsCol2Bullet4: "Nützlich für trockene Garagen, Schränke, Lagerräume und Arbeitsbereiche",
+    vsCol2Bullet5: "Starke Klebkraft (nicht wasserfest – trocken halten oder in feuchten Räumen schützen)",
+    vsCol2Bullet6: "Vorgedruckte, langlebige Klebeetiketten zum sofortigen Abziehen und Aufkleben",
     bestUsesTitle: "Beste Anwendungen für den QR-Code-Generator",
     bestUsesIntro: "Verwenden Sie den QR-Code-Generator von QrSortable für:",
     bestUsesList: [
@@ -393,7 +393,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "Kann ich generierte QR-Etiketten für die Langzeitlagerung verwenden?",
-        a: "Ja. Druckbare QR- und Barcode-Etiketten eignen sich bestens für Schränke, Dachböden und Lagerräume. Für feuchte Keller, Garagen oder starke Beanspruchung sind unsere vorgedruckten, wasserabweisenden physischen Premium-Etikettenpakete besonders langlebig."
+        a: "Ja. Sowohl druckbare PDF-Bögen als auch unsere physischen Premium-Etikettenpakete haften stark auf sauberen, trockenen Innenflächen wie Schränken, Regalen und Lagerräumen. Da die Etiketten selbstklebend, aber nicht wasserfest sind, empfiehlt sich bei feuchten Kellern oder Garagen ein Schutz mit klarem Paketband."
       },
       {
         q: "Kann ich mein generiertes PDF später erneut herunterladen?",
@@ -401,7 +401,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "Was ist der Unterschied zwischen gedruckten Etiketten und Premium-Etikettenpaketen?",
-        a: "Druckbare PDFs ermöglichen den sofortigen Start am eigenen Drucker in A4 oder A5. Physische Premium-Etikettenpakete kommen fertig gedruckt auf reiß- und wasserfestem Material für dauerhafte Beanspruchung."
+        a: "Druckbare PDFs ermöglichen den sofortigen Start am eigenen Drucker in A4 oder A5. Physische Premium-Etikettenpakete kommen fertig gedruckt auf praktischen Klebeetiketten-Bögen (nicht wasserfest) für trockene Kisten und Behälter."
       },
       {
         q: "Welche Informationen kann ich nach dem Scannen eines generierten Etiketts speichern?",
@@ -518,9 +518,9 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
     vsCol2Bullet1: "Prêt à l’emploi sans impression à domicile",
     vsCol2Bullet2: "Conçu pour une plus grande durabilité",
     vsCol2Bullet3: "Idéal pour le stockage à long terme et les manipulations répétées",
-    vsCol2Bullet4: "Utile pour les garages, sous-sols, pièces de stockage et espaces de travail animés",
-    vsCol2Bullet5: "Un bon choix lorsque les étiquettes doivent résister à un usage plus fréquent",
-    vsCol2Bullet6: "Fabriqué à partir de matériaux de haute qualité, résistants aux déchirures et à l’eau",
+    vsCol2Bullet4: "Idéal pour les placards, greniers secs, pièces de rangement et cartons de déménagement",
+    vsCol2Bullet5: "Forte adhérence (non résistant à l’eau : à garder au sec ou à protéger)",
+    vsCol2Bullet6: "Planches d’étiquettes adhésives pré-imprimées prêtes à coller sans imprimante",
     bestUsesTitle: "Meilleures Utilisations pour le Générateur de Code QR pour Stockage",
     bestUsesIntro: "Utilisez le Générateur de Code QR pour Stockage de QrSortable pour :",
     bestUsesList: [
@@ -600,7 +600,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "Puis-je utiliser des étiquettes QR générées pour le stockage à long terme ?",
-        a: "Oui. Elles conviennent très bien aux placards, greniers et pièces de rangement. Pour les caves humides ou manipulations intensives, nos packs d’étiquettes physiques premium résistants à l’eau seront encore plus durables."
+        a: "Oui. Nos PDF imprimables comme nos packs d’étiquettes physiques sont autocollants pour des surfaces intérieures propres et sèches. Comme ils sont adhésifs mais non résistants à l’eau, gardez les cartons au sec ou protégez l’étiquette avec du ruban adhésif transparent en cave humide."
       },
       {
         q: "Puis-je télécharger à nouveau mon PDF généré plus tard ?",
@@ -608,7 +608,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "Quelle est la différence entre les étiquettes imprimées et les packs d’étiquettes premium ?",
-        a: "Les PDF imprimables permettent de démarrer tout de suite chez vous ou au bureau en A4 ou A5. Les packs physiques premium sont livrés prêts à coller sur un support résistant aux déchirures et à l’humidité."
+        a: "Les PDF imprimables permettent de démarrer tout de suite chez vous ou au bureau en A4 ou A5. Les packs physiques premium sont livrés prêts à coller sur des planches adhésives pré-imprimées (non résistantes à l’eau)."
       },
       {
         q: "Quelles informations puis-je stocker après avoir scanné une étiquette générée ?",
@@ -725,9 +725,9 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
     vsCol2Bullet1: "Listas para usar sin necesidad de impresión en casa",
     vsCol2Bullet2: "Diseñadas para una mayor durabilidad",
     vsCol2Bullet3: "Mejores para almacenamiento a largo plazo y manipulación repetida",
-    vsCol2Bullet4: "Útiles para garajes, sótanos, salas de almacenamiento y espacios de trabajo de gran actividad",
-    vsCol2Bullet5: "Una buena opción cuando las etiquetas deben soportar un uso más frecuente",
-    vsCol2Bullet6: "Fabricadas con materiales de alta calidad, resistentes al desgarro y al agua",
+    vsCol2Bullet4: "Útiles para armarios, trasteros secos, salas de almacenamiento y cajas de mudanza",
+    vsCol2Bullet5: "Fuerte respaldo adhesivo (no resistentes al agua; mantener en lugar seco)",
+    vsCol2Bullet6: "Etiquetas adhesivas preimpresas listas para despegar y pegar sin impresora",
     bestUsesTitle: "Mejores Usos para el Generador de Códigos QR para Almacenamiento",
     bestUsesIntro: "Utilice el Generador de Códigos QR para Almacenamiento de QrSortable para:",
     bestUsesList: [
@@ -807,7 +807,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "¿Puedo utilizar etiquetas QR generadas para almacenamiento a largo plazo?",
-        a: "Sí. Las etiquetas imprimibles funcionan muy bien en armarios, áticos y cuartos de almacenamiento. Para garajes húmedos o uso rudo, nuestros paquetes físicos premium resistentes al agua ofrecen mayor durabilidad."
+        a: "Sí. Tanto los PDF imprimibles como nuestros paquetes físicos premium son etiquetas adhesivas pensadas para superficies interiores limpias y secas. Al no ser resistentes al agua, mantén las cajas en lugares secos o protégelas con cinta transparente en zonas húmedas."
       },
       {
         q: "¿Puedo volver a descargar mi PDF generado más tarde?",
@@ -815,7 +815,7 @@ const TRANSLATIONS_PAGE: Record<string, any> = {
       },
       {
         q: "¿Cuál es la diferencia entre las etiquetas impresas y los paquetes de etiquetas premium?",
-        a: "Los PDF imprimibles le permiten empezar al momento en casa u oficina en formato A4 o A5. Los paquetes físicos premium vienen preimpresos en material resistente al agua y al desgarro."
+        a: "Los PDF imprimibles le permiten empezar al momento en casa u oficina en formato A4 o A5. Los paquetes físicos premium vienen preimpresos en hojas adhesivas listas para pegar (no resistentes al agua)."
       },
       {
         q: "¿Qué información puedo almacenar después de escanear una etiqueta generada?",

@@ -1,15 +1,15 @@
 # QrSortable - Smart QR Code & Barcode Storage Labels
 
-> QrSortable connects physical QR code and Code-128 barcode labels (available as pre-printed waterproof packs and instant printable A4/A5 PDF sheets) to digital inventory records containing item lists, high-resolution photos, remarks, locations, and categories—so households, movers, warehouses, and businesses know what is inside every box before opening it.
+> QrSortable connects physical QR code and Code-128 barcode labels (available as pre-printed adhesive label packs—for dry indoor use, not water-resistant—and instant printable A4/A5 PDF sheets) to digital inventory records containing item lists, high-resolution photos, remarks, locations, and categories—so households, movers, warehouses, and businesses know what is inside every box before opening it.
 
 ## Navigation & Key Pages
 
 - [Home](https://www.qrsortable.com/) - Overview of product capabilities, features, and dynamic QR visualizers.
-- [Shop & Packs](https://www.qrsortable.com/#products) - Purchase instant printable PDF sheets or pre-printed waterproof label packs:
+- [Shop & Packs](https://www.qrsortable.com/#products) - Purchase instant printable PDF sheets or pre-printed adhesive label packs:
   - [Instant PDF Label Sheets (QR & Barcodes)](https://www.qrsortable.com/features/qr-code-generator-storage) ([Markdown](https://www.qrsortable.com/features/qr-code-generator-storage.md)) — **€2.00/A5 page (6 labels)** · **€3.00/A4 page (12 labels)** (`SKU: QRS-PDF-A5 / QRS-PDF-A4`, €0 shipping, instant PDF auto-download)
-  - [Standard Pack (48 Barcode Labels)](https://www.qrsortable.com/product/starter-pack) — **€14.99** (48 unique Code-128 barcodes, black color-coded)
-  - [Standard Pack (48 QR Labels)](https://www.qrsortable.com/product/pro-pack) — **€14.99** (48 unique QR codes in black, blue, yellow, pink)
-  - [Large Pack (100 QR Labels)](https://www.qrsortable.com/product/business-pack) — **€29.99** (100 heavy-duty waterproof QR labels, black color-coded)
+  - [Standard Pack (48 Barcode Labels)](https://www.qrsortable.com/product/starter-pack) — **€14.99** (48 unique adhesive Code-128 barcodes, black color-coded; not water-resistant)
+  - [Standard Pack (48 QR Labels)](https://www.qrsortable.com/product/pro-pack) — **€14.99** (48 unique adhesive QR codes in black, blue, yellow, pink; not water-resistant)
+  - [Large Pack (100 QR Labels)](https://www.qrsortable.com/product/business-pack) — **€29.99** (100 heavy-duty adhesive QR labels, black color-coded; not water-resistant)
 - [Get The App](https://www.qrsortable.com/get-the-app) - Download the free companion app for iOS and Android (EN, DE, FR, ES).
 - [Articles](https://www.qrsortable.com/articles) - Organization tips, expert research, packing guides, and moving resources.
 - [About Us](https://www.qrsortable.com/about) - Our story and values.
@@ -20,6 +20,7 @@
 
 ## Featured Articles & Research
 
+- [How Long Do QR Storage Labels Last? Print Sizing, Adhesive Care & Zero Link Rot](https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last) ([Markdown](https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last.md)) - Data-backed guide citing IKEA Life at Home (68% catch-all clutter), Pixie Survey (~60 hrs/yr searching), ISO/IEC 18004 (10:1 sizing, 4-module quiet zone, ECC Q), Pew Research link-rot data (25% web decay), and honest guidance that QrSortable labels are adhesive (not water-resistant) for dry indoor use.
 - [Know What's Inside Every Box Before Opening It: What 8 Experts Say](https://www.qrsortable.com/articles/know-whats-inside-every-box-before-opening-it) ([Markdown](https://www.qrsortable.com/articles/know-whats-inside-every-box-before-opening-it.md)) - Expert roundup across events, warehousing, fulfillment, healthcare, and tech showing 25% shorter pick times, 77% less weekly receiving time, and 50%+ faster item finding.
 - [Smart QR Code Labels for Storage Bins: Scan, Search, and Organize Every Box](https://www.qrsortable.com/articles/smart-qr-code-labels-for-storage-bins) - Complete guide to smart QR storage bin labels, static vs. dynamic QR codes, and step-by-step setup.
 - [The Ultimate Guide to QR Code Storage Labels](https://www.qrsortable.com/articles/the-ultimate-guide-to-qr-code-storage-labels) - How to build a smart home inventory system.
@@ -42,6 +43,7 @@
 
 - [QrSortable Brand Logo (PNG 512×512)](https://www.qrsortable.com/images/qrsortable-logo-512.png) ([SVG](https://www.qrsortable.com/favicon.svg))
 - [QrSortable Complete System & Label Photo](https://www.qrsortable.com/images/qrsortable_product.png)
+- [QrSortable Storage Labels Built to Last & App Preview](https://www.qrsortable.com/images/qr_storage_labels_longevity_hero.jpg)
 - [Instant PDF Label Studio Sheet Preview](https://www.qrsortable.com/images/feature_codegenerated.png)
 - [Mobile App Box Grid Overview](https://www.qrsortable.com/images/app_preview_grid.png)
 - [Mobile App Item & Photo Logging](https://www.qrsortable.com/images/app_add_item_detail.png)

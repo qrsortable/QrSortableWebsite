@@ -20,6 +20,30 @@ const assetTags = [
 
 const BRAND_LOGO = 'https://www.qrsortable.com/images/qrsortable-logo-512.png';
 const BRAND_PRODUCT_IMAGE = 'https://www.qrsortable.com/images/qrsortable_product.png';
+const ORGANIZATION_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'QrSortable',
+  url: 'https://www.qrsortable.com/',
+  email: 'info@qrsortable.com',
+  logo: {
+    '@type': 'ImageObject',
+    url: BRAND_LOGO,
+    width: 512,
+    height: 512
+  },
+  image: [
+    BRAND_PRODUCT_IMAGE,
+    'https://www.qrsortable.com/images/qr_storage_labels_longevity_hero.jpg',
+    'https://www.qrsortable.com/images/feature_codegenerated.png'
+  ],
+  sameAs: [
+    'https://x.com/QrSortable',
+    'https://www.facebook.com/share/14iQCiz7hCH/',
+    'https://www.instagram.com/qrsortable2026/',
+    'https://www.linkedin.com/company/135935143/admin/dashboard/'
+  ]
+};
 
 function escapeHtml(str) {
   return String(str)
@@ -41,6 +65,9 @@ function buildPageHtml({
   bodyHtml
 }) {
   const pageUrl = `https://www.qrsortable.com${routePath}`;
+  const allSchemas = schemas.some((s) => s['@type'] === 'Organization')
+    ? schemas
+    : [ORGANIZATION_SCHEMA, ...schemas];
   return `<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -48,6 +75,8 @@ function buildPageHtml({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#1a1a1a" />
+    <meta name="application-name" content="QrSortable" />
+    <meta name="apple-mobile-web-app-title" content="QrSortable" />
     <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
@@ -67,6 +96,7 @@ function buildPageHtml({
     <link rel="alternate" hreflang="es" href="${pageUrl}?lang=es" />
     <link rel="alternate" hreflang="x-default" href="${pageUrl}" />
     <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://www.qrsortable.com/llms.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Full Text" href="https://www.qrsortable.com/llms-full.txt" />
     ${extraHead}
 
     <meta property="og:type" content="${ogType}" />
@@ -82,7 +112,7 @@ function buildPageHtml({
     <meta name="twitter:description" content="${escapeHtml(description)}" />
     <meta name="twitter:image" content="${ogImage}" />
 
-    ${schemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n    ')}
+    ${allSchemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n    ')}
 
     ${assetTags}
   </head>
@@ -425,16 +455,16 @@ writePrerenderFile(
       </section>
 
       <section style="margin: 2rem 0;">
-        <h2>Printable PDF Labels vs. Pre-Printed Waterproof Packs</h2>
+        <h2>Printable PDF Labels vs. Pre-Printed Adhesive Label Packs</h2>
         <table>
           <thead>
-            <tr><th>Feature</th><th>Instant PDF Label Sheets</th><th>Waterproof Label Packs</th></tr>
+            <tr><th>Feature</th><th>Instant PDF Label Sheets</th><th>Pre-Printed Adhesive Packs</th></tr>
           </thead>
           <tbody>
             <tr><td>Fulfillment</td><td>Instant PDF download (€0 shipping)</td><td>Pre-printed packs shipped to your door</td></tr>
             <tr><td>Pricing</td><td>€2/page (A5, 6 codes) · €3/page (A4, 12 codes)</td><td>€14.99 (48 labels) · €29.99 (100 labels)</td></tr>
-            <tr><td>Customization</td><td>Custom Hex QR color, box Tag Name, cut guides</td><td>Pre-printed color-coded or black heavy-duty sets</td></tr>
-            <tr><td>Best For</td><td>Same-day moving prep, home, office &amp; reprints</td><td>Damp garages, basements &amp; heavy handling</td></tr>
+            <tr><td>Customization</td><td>Custom Hex QR color, box Tag Name, cut guides</td><td>Pre-printed color-coded or black adhesive sets</td></tr>
+            <tr><td>Best For</td><td>Same-day moving prep, home, office &amp; reprints</td><td>Dry indoor boxes, closets, storage rooms &amp; moving (not water-resistant)</td></tr>
           </tbody>
         </table>
       </section>
@@ -463,21 +493,21 @@ const productPrerenders = [
     name: 'Standard Pack (48 Barcode Labels)',
     price: '14.99',
     image: 'https://lh3.googleusercontent.com/d/15PXsmikKti6F-BT7tfpcVlx7bqA0qfnE',
-    desc: 'Keep home, storage, or moving items organized with ease. 48 unique black waterproof Code-128 barcode labels linked to the QrSortable app.'
+    desc: 'Keep home, storage, or moving items organized with ease. 48 unique black adhesive Code-128 barcode labels (for dry indoor use, not water-resistant) linked to the QrSortable app.'
   },
   {
     slug: 'pro-pack',
     name: 'Standard Pack (48 QR Labels)',
     price: '14.99',
     image: 'https://lh3.googleusercontent.com/d/1KMkk7zFMkMXXF40zllqPNOZASgT39GRd',
-    desc: 'A multi-purpose organization kit for home, storage, or moving. 48 unique color-coded waterproof QR storage labels.'
+    desc: 'A multi-purpose organization kit for home, storage, or moving. 48 unique color-coded adhesive QR storage labels (for dry indoor use, not water-resistant).'
   },
   {
     slug: 'business-pack',
     name: 'Large Pack (100 QR Labels)',
     price: '29.99',
     image: 'https://lh3.googleusercontent.com/d/12dbFsmeQOr3HmTM4CZB375zZv2JxXVSW',
-    desc: 'Ideal for small businesses, large estates, or professional organizers. 100 heavy-duty waterproof QR labels.'
+    desc: 'Ideal for small businesses, large estates, or dry indoor storage. 100 heavy-duty adhesive QR labels (not water-resistant).'
   }
 ];
 
@@ -645,6 +675,7 @@ writePrerenderFile(
     bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
       <h1>QrSortable Articles &amp; Guides</h1>
       <ul>
+        <li><a href="https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last">How Long Do QR Storage Labels Last? Print Sizing, Adhesive Care &amp; Zero Link Rot</a></li>
         <li><a href="https://www.qrsortable.com/articles/know-whats-inside-every-box-before-opening-it">Know What’s Inside Every Box Before Opening It: What 8 Experts Say</a></li>
         <li><a href="https://www.qrsortable.com/articles/smart-qr-code-labels-for-storage-bins">Smart QR Code Labels for Storage Bins</a></li>
         <li><a href="https://www.qrsortable.com/articles/the-ultimate-guide-to-qr-code-storage-labels">The Ultimate Guide to QR Code Storage Labels</a></li>
@@ -753,7 +784,7 @@ const additionalFeaturePrerenders = [
     desc: 'Need help with QrSortable? Contact the Support Team for QR code label setup, scanning help, PDF downloads, orders, Multi-User Sharing, Moving Mode, and troubleshooting.',
     image: BRAND_PRODUCT_IMAGE,
     h1: 'QrSortable Support Team & Help Center',
-    summary: 'Get fast assistance from our team in Rohrbach, Germany for waterproof label orders, printable PDF sheets, Multi-User Sharing, Moving Mode, and app troubleshooting.'
+    summary: 'Get fast assistance from our team in Rohrbach, Germany for adhesive label orders, printable PDF sheets, Multi-User Sharing, Moving Mode, and app troubleshooting.'
   }
 ];
 
@@ -875,4 +906,125 @@ writePrerenderFile(
     </main>`
   })
 );
+
+// 6. Article: How Long Do QR Storage Labels Last?
+const longevityArticleUrl = 'https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last';
+const longevityArticleImg = 'https://www.qrsortable.com/images/qr_storage_labels_longevity_hero.jpg';
+const longevityArticleTitle = 'How Long Do QR Storage Labels Last? Print Sizing, Adhesive Care & Zero Link Rot';
+const longevityArticleDesc =
+  'Research-backed guide on QR storage label longevity, print sizing (10:1 rule), adhesive care on plastic bins, and avoiding link rot—no account needed.';
+const longevityFaqs = [
+  {
+    q: 'Are QrSortable physical and printable labels waterproof or water-resistant?',
+    a: 'No. QrSortable pre-printed packs and home-printed A4/A5 sticker sheets use adhesive backing designed for clean, dry indoor surfaces, and they are not water-resistant. Keep labeled boxes in dry rooms, or cover dry labels with clear packing tape if condensation or rain is expected.'
+  },
+  {
+    q: 'How small can I print a QR storage label and still scan reliably?',
+    a: 'Follow the 10:1 scan distance guideline with an absolute close-up floor of 2 cm × 2 cm (20 mm), plus a blank 4-module white margin around every side. QrSortable A4 (12/page) and A5 (6/page) PDF grids already leave clean white margins around each label cell.'
+  },
+  {
+    q: 'Why do adhesive labels sometimes peel off plastic storage bins?',
+    a: 'Plastic tubs made of HDPE or polypropylene have low surface energy and mold residue. Wiping the flat bin wall dry with alcohol first and avoiding curved corners prevents edge lifting.'
+  },
+  {
+    q: 'Do I need to create an account just to organize boxes with QR codes?',
+    a: 'No. QrSortable supports starting regular storage inventories without mandatory sign-up walls, so you can scan labels, log photos, and search items immediately.'
+  },
+  {
+    q: 'What happens if a paper label gets scratched or torn?',
+    a: 'Error Correction Level Q recovers up to 25% of damaged code modules, and with QrSortable you can re-download unlocked PDF sheets anytime to print a fresh replacement.'
+  }
+];
+
+writePrerenderFile(
+  'articles/how-long-do-qr-storage-labels-last.html',
+  buildPageHtml({
+    routePath: '/articles/how-long-do-qr-storage-labels-last',
+    title: 'How to Make QR Storage Labels Last for Years | QrSortable',
+    description: longevityArticleDesc,
+    keywords:
+      'qr storage, qr code for organization, organization qr code, qr codes for storage bins, qr code storage labels durability, printable qr storage labels',
+    ogType: 'article',
+    ogImage: longevityArticleImg,
+    extraHead: `<link rel="alternate" type="text/markdown" title="AI & Markdown Version" href="https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last.md" />`,
+    schemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.qrsortable.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://www.qrsortable.com/articles' },
+          { '@type': 'ListItem', position: 3, name: longevityArticleTitle, item: longevityArticleUrl }
+        ]
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: longevityArticleTitle,
+        description: longevityArticleDesc,
+        image: [longevityArticleImg],
+        datePublished: '2026-12-07',
+        dateModified: '2026-12-07',
+        inLanguage: 'en',
+        mainEntityOfPage: { '@type': 'WebPage', '@id': longevityArticleUrl },
+        author: { '@type': 'Organization', name: 'QrSortable', url: 'https://www.qrsortable.com' },
+        publisher: {
+          '@type': 'Organization',
+          name: 'QrSortable',
+          url: 'https://www.qrsortable.com',
+          logo: { '@type': 'ImageObject', url: BRAND_LOGO, width: 512, height: 512 }
+        },
+        about: ['QR storage labels', 'QR code for organization', 'adhesive label longevity', 'ISO/IEC 18004 sizing'],
+        citation: [
+          'https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/',
+          'https://www.qrcode.com/en/about/error_correction.html',
+          'https://lifeathome.ikea.com/'
+        ],
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['#article-headline', '#article-lead', '#cost', '#materials', '#faq']
+        }
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: longevityFaqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a }
+        }))
+      }
+    ],
+    bodyHtml: `<main style="max-width: 820px; margin: 0 auto; padding: 3rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7;">
+      <nav aria-label="Breadcrumb" style="margin-bottom: 1.5rem; font-size: 0.9rem;">
+        <a href="https://www.qrsortable.com/">Home</a> / <a href="https://www.qrsortable.com/articles">Articles</a>
+      </nav>
+      <article>
+        <h1 id="article-headline">${escapeHtml(longevityArticleTitle)}</h1>
+        <p id="article-lead">Labeling forty storage boxes feels productive—until half of them peel off plastic bins over winter or fail to scan on a high garage shelf. Here is what materials science, QR engineering standards, and digital decay research say about building a QR organization system that still works years from now.</p>
+        <section id="cost">
+          <h2>1. Why &ldquo;Out of Sight&rdquo; Storage Quietly Costs Days Every Year</h2>
+          <p>IKEA Life at Home / Store &amp; Organize research (31,000+ people, 31 markets) found 68% of households maintain a catch-all clutter zone, while the Pixie Lost &amp; Found Survey measured ~60 hours per year spent searching for misplaced items.</p>
+        </section>
+        <section id="materials">
+          <h2>2. Adhesive Care: Strong Adhesive, Not Water-Resistant</h2>
+          <p>Both QrSortable pre-printed packs and printable A4/A5 sticker sheets use adhesive backing designed for clean, dry indoor surfaces (not water-resistant). Wipe low-surface-energy HDPE/PP plastic panels clean and dry first, leave a 4-module quiet zone per ISO/IEC 18004, and pair encrypted box IDs with no-account mobile lookup to avoid the 25% web link rot documented by Pew Research Center.</p>
+        </section>
+        <section id="faq">
+          <h2>Frequently Asked Questions</h2>
+          ${longevityFaqs.map((item) => `<h3>${escapeHtml(item.q)}</h3><p>${escapeHtml(item.a)}</p>`).join('')}
+        </section>
+      </article>
+    </main>`
+  })
+);
+
+// Clean internal AI Studio upload artifacts from production dist/
+const distAiStudioDir = path.join(distDir, 'assets', 'aistudio');
+if (fs.existsSync(distAiStudioDir)) {
+  fs.rmSync(distAiStudioDir, { recursive: true, force: true });
+  console.log('prerender-seo: cleaned dist/assets/aistudio from production output');
+}
+
+
 

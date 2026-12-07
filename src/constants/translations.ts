@@ -98,7 +98,7 @@ export const TRANSLATIONS: any = {
     },
     seo: {
       homeTitle: 'QrSortable | Printable & Smart QR Storage Labels',
-      homeDesc: 'Organize storage and moving boxes effortlessly. Print custom A4/A5 QR & barcode PDF labels instantly from €2 or order waterproof sticker packs.',
+      homeDesc: 'Organize storage and moving boxes effortlessly. Print custom A4/A5 QR & barcode PDF labels instantly from €2 or order pre-printed adhesive label packs.',
       keywords: 'printable QR storage labels, QR code generator for storage, A4 A5 barcode label PDF, moving inventory app, smart box labels, QrSortable'
     },
     features: {
@@ -517,7 +517,7 @@ export const TRANSLATIONS: any = {
     },
     seo: {
       homeTitle: 'QrSortable | Druckbare & Smarte QR-Lageretiketten',
-      homeDesc: 'Kisten und Umzüge sofort organisieren: Druckbare A4/A5 QR- & Barcode-PDFs ab 2 € direkt herunterladen oder wasserfeste Etiketten-Packs bestellen.',
+      homeDesc: 'Kisten und Umzüge sofort organisieren: Druckbare A4/A5 QR- & Barcode-PDFs ab 2 € direkt herunterladen oder vorgedruckte Klebeetiketten-Packs bestellen.',
       keywords: 'QR-Code Etiketten drucken, QR-Code-Generator Aufbewahrung, A4 A5 Barcode Etiketten PDF, Lageretiketten, Umzugsetiketten, QrSortable'
     },
     features: {
@@ -1355,7 +1355,7 @@ export const TRANSLATIONS: any = {
     },
     seo: {
       homeTitle: 'QrSortable | Etiquetas QR Imprimibles y de Almacenamiento',
-      homeDesc: 'Organiza cajas y mudanzas al instante: diseña hojas PDF A4/A5 de QR y códigos de barras desde 2 € para imprimir o pide packs resistentes al agua.',
+      homeDesc: 'Organiza cajas y mudanzas al instante: diseña hojas PDF A4/A5 de QR y códigos de barras desde 2 € para imprimir o pide packs de etiquetas adhesivas.',
       keywords: 'etiquetas QR imprimibles, generador QR almacenamiento, hojas PDF A4 A5 código de barras, etiquetas QR mudanza, QrSortable'
     },
     features: {

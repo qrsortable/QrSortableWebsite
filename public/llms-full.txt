@@ -25,13 +25,13 @@ Return Policy: https://www.qrsortable.com/return-policy
    - **Delivery, Print & Re-Download**: Instant PDF auto-download after secure Mollie checkout; **€0.00 shipping** (no street address needed). Print at `100% Actual Size`. Re-download anytime via *Unlocked Printable PDF Orders* on the web or *Menu → Orders → Download* in the iOS/Android app (`EN, DE, FR, ES`).
 
 2. **Standard Pack (48 Barcode Labels)** — **€14.99** (https://www.qrsortable.com/product/starter-pack)
-   - 48 pre-printed, waterproof, durable Code-128 barcode labels (black color-coded).
+   - 48 pre-printed adhesive Code-128 barcode labels (black color-coded; designed for clean, dry indoor surfaces, not water-resistant).
 
 3. **Standard Pack (48 QR Labels)** — **€14.99** (https://www.qrsortable.com/product/pro-pack)
-   - 48 pre-printed, waterproof, color-coded QR labels (black, blue, yellow, pink).
+   - 48 pre-printed, color-coded adhesive QR labels (black, blue, yellow, pink; designed for clean, dry indoor surfaces, not water-resistant).
 
 4. **Large Pack (100 QR Labels)** — **€29.99** (https://www.qrsortable.com/product/business-pack)
-   - 100 heavy-duty waterproof QR labels designed for large homes, moves, and small businesses.
+   - 100 heavy-duty adhesive QR labels designed for large homes, moves, and small businesses in dry indoor spaces (not water-resistant).
 
 - **Accepted Payment & Currencies**: Mollie checkout supporting EUR (`€`), USD (`$`), and GBP (`£`).
 - **Physical Shipping Zones**:
@@ -40,6 +40,20 @@ Return Policy: https://www.qrsortable.com/return-policy
   - **United Kingdom**: €20.00
   - **Rest of World**: €25.00
 - **Returns**: 14-day return window for unopened, unused physical label packs (contact `info@qrsortable.com`).
+
+---
+
+## Featured Research: How Long Do QR Storage Labels Last? Print Sizing, Adhesive Care & Zero Link Rot
+
+Canonical URL: https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last
+Markdown Version: https://www.qrsortable.com/articles/how-long-do-qr-storage-labels-last.md
+Published: 2026-12-07
+
+### Key Facts & Citations
+- **Label Material & Moisture Truth**: Both QrSortable pre-printed packs and printable A4/A5 sticker sheets use **strong adhesive backing designed for clean, dry indoor surfaces** and are **NOT water-resistant / waterproof**. Wipe low-surface-energy HDPE/PP plastic bins dry before sticking on flat panels, or cover dry labels with clear packing tape in damp spaces.
+- **Clutter & Search Time**: IKEA *Store & Organize* Report (31,000+ people, 31 markets) found **68%** keep a catch-all clutter zone and **37%** plan storage upgrades within 6 months; Pixie Lost & Found Survey measured ~**60 hours/year** wasted searching for misplaced belongings.
+- **Print Engineering (ISO/IEC 18004 / Denso Wave)**: Keep a **4-module Quiet Zone**, **Error Correction Level Q (25%)**, **10:1 scan distance ratio** (minimum `2 cm × 2 cm` close-up; `8:1` in dim rooms), and print PDFs at **100% Actual Size**.
+- **Link Rot Prevention**: Pew Research Center (May 2024) found **25%** of 2013–2023 webpages disappeared (**38%** from 2013; **8%** from 2023). QrSortable uses encrypted box identifiers with no-account lookup and re-downloadable PDFs.
 
 ---
 
@@ -81,6 +95,6 @@ Eight professionals across events, warehousing, e-commerce fulfillment, healthca
 - **QR Code Inventory Preview** (https://www.qrsortable.com/features/qr-code-inventory-preview): Scan any box label to inspect high-res photos, item lists, remarks, and locations without opening the box.
 - **Moving Box Organizer** (https://www.qrsortable.com/features/moving-box-organizer): Color-coded labels grouped by room and priority for stress-free moves.
 - **Shared Inventory Management** (https://www.qrsortable.com/features/shared-inventory-management): Multi-user access for families, roommates, and teams.
-- **QR Code Generator for Storage** (https://www.qrsortable.com/features/qr-code-generator-storage): Generate and print custom encrypted A4 or A5 QR and Code-128 barcode PDF sheets from the web studio or mobile app, or order durable pre-printed waterproof packs.
+- **QR Code Generator for Storage** (https://www.qrsortable.com/features/qr-code-generator-storage): Generate and print custom encrypted A4 or A5 QR and Code-128 barcode PDF sheets from the web studio or mobile app, or order pre-printed adhesive label packs (for dry indoor use, not water-resistant).
 - **Multilingual Inventory App** (https://www.qrsortable.com/features/multilingual-inventory-app): Native interface in English, German, French, and Spanish.
 - **Secure Inventory Tracking** (https://www.qrsortable.com/features/secure-inventory-tracking) & **Start Without an Account** (https://www.qrsortable.com/features/no-account-needed).

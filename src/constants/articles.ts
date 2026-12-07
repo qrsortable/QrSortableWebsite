@@ -34,6 +34,33 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: '7',
+    slug: 'how-long-do-qr-storage-labels-last',
+    title: {
+      EN: 'How Long Do QR Storage Labels Last? Print Sizing, Adhesive Care & Zero Link Rot',
+      DE: 'Wie lange halten QR-Lageretiketten? Druckgröße, Klebekraft & Schutz vor Link-Rot',
+      FR: 'Combien de temps durent les étiquettes QR de rangement ? Taille, adhérence et zéro lien mort',
+      ES: '¿Cuánto duran las etiquetas QR de almacenamiento? Tamaño, adhesión y cero enlaces rotos'
+    },
+    excerpt: {
+      EN: 'What materials science, ISO/IEC 18004 sizing (10:1 rule), adhesive care on plastic bins, and Pew Research link-rot data reveal about making dry indoor QR labels last for years.',
+      DE: 'Was Materialpraxis, ISO/IEC 18004 (10:1-Regel), Klebekraft auf Kunststoffboxen und Pew-Link-Rot-Daten über langlebige QR-Lageretiketten zeigen.',
+      FR: 'Norme ISO 18004 (règle 10:1), adhérence sur bacs plastique et données Pew Research sur les liens morts : le guide pour des étiquettes adhésives durables.',
+      ES: 'Norma ISO 18004 (regla 10:1), adhesión en cajas plásticas y datos de enlaces rotos de Pew Research para etiquetas QR duraderas en interiores.'
+    },
+    content: {
+      EN: 'What materials science, ISO/IEC 18004 sizing (10:1 rule), adhesive care on plastic bins, and Pew Research link-rot data reveal about making dry indoor QR labels last for years.',
+      DE: 'Was Materialpraxis, ISO/IEC 18004 (10:1-Regel), Klebekraft auf Kunststoffboxen und Pew-Link-Rot-Daten über langlebige QR-Lageretiketten zeigen.',
+      FR: 'Norme ISO 18004 (règle 10:1), adhérence sur bacs plastique et données Pew Research sur les liens morts : le guide pour des étiquettes adhésives durables.',
+      ES: 'Norma ISO 18004 (regla 10:1), adhesión en cajas plásticas y datos de enlaces rotos de Pew Research para etiquetas QR duraderas en interiores.'
+    },
+    date: '2026-12-07',
+    author: 'QrSortable Team',
+    readTime: '7 min',
+    category: 'Organization',
+    image: '/images/qr_storage_labels_longevity_hero.jpg'
+  },
+  {
     id: '6',
     slug: 'know-whats-inside-every-box-before-opening-it',
     title: {

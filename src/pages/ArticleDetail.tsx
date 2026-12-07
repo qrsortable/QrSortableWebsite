@@ -74,6 +74,9 @@ export const ArticleDetail: React.FC = () => {
 
   const title = article.title[language as keyof typeof article.title];
   const content = article.content[language as keyof typeof article.content];
+  const absoluteImageUrl = article.image.startsWith('http')
+    ? article.image
+    : `https://www.qrsortable.com${article.image}`;
 
   return (
     <div className="min-h-screen bg-white flex flex-col">
@@ -83,12 +86,12 @@ export const ArticleDetail: React.FC = () => {
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={article.excerpt[language as keyof typeof article.excerpt]} />
-        <meta property="og:image" content={article.image} />
+        <meta property="og:image" content={absoluteImageUrl} />
         <meta property="og:type" content="article" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={article.excerpt[language as keyof typeof article.excerpt]} />
-        <meta name="twitter:image" content={article.image} />
+        <meta name="twitter:image" content={absoluteImageUrl} />
         
         <link rel="alternate" hrefLang="en" href={`https://www.qrsortable.com/articles/${article.slug}`} />
         <link rel="alternate" hrefLang="de" href={`https://www.qrsortable.com/articles/${article.slug}?lang=de`} />
@@ -128,7 +131,7 @@ export const ArticleDetail: React.FC = () => {
             "@context": "https://schema.org",
             "@type": "BlogPosting",
             "headline": title,
-            "image": [article.image],
+            "image": [absoluteImageUrl],
             "datePublished": article.date,
             "author": [{
               "@type": "Person",
