@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Instagram, Facebook, Linkedin, ArrowUpRight, MapPin } from 'lucide-react';
+import { Mail, Instagram, Youtube, Facebook, Linkedin, ArrowUpRight, MapPin } from 'lucide-react';
 import { useTranslation } from '../contexts/LanguageContext';
 import { useCookies } from '../contexts/CookieContext';
 import { BrandLogo } from './BrandLogo';
@@ -55,10 +55,11 @@ export const Footer: React.FC = () => {
             <p className="text-gray-300 font-bold leading-relaxed mb-10 max-w-xs mx-auto md:mx-0">
               {t('footer', 'slogan')}
             </p>
-            <div className="flex items-center space-x-4">
+            <div className="flex items-center flex-wrap justify-center md:justify-start gap-3">
               {[
                 { Icon: XIcon, href: "https://x.com/QrSortable", label: "X" },
-                { Icon: Instagram, href: "https://www.instagram.com/qrsortable2026/", label: "Instagram" },
+                { Icon: Instagram, href: "https://www.instagram.com/QRSORTABLE/", label: "Instagram" },
+                { Icon: Youtube, href: "https://www.youtube.com/@QrSortable", label: "YouTube" },
                 { Icon: Facebook, href: "https://www.facebook.com/share/14iQCiz7hCH/", label: "Facebook" },
                 { Icon: Linkedin, href: "https://www.linkedin.com/company/135935143/admin/dashboard/", label: "LinkedIn" }
               ].map(({ Icon, href, label }) => (

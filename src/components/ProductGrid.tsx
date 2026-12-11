@@ -17,6 +17,7 @@ import { GENERATOR_STUDIO_TRANSLATIONS } from '../constants/codeGeneratorTransla
 import { COLOR_SWATCH_PRESETS } from '../constants/colorSwatches';
 import { PRICE_PER_PAGE_EUR } from '../utils/labelPdfGenerator';
 import { StarRating } from './StarRating';
+import { AmazonButton } from './AmazonButton';
 import { useProductFeedback } from '../contexts/FeedbackContext';
 import { GeneratorCodeType, GeneratorPageFormat } from '../types';
 
@@ -260,13 +261,22 @@ const ProductCard: React.FC<{ product: any }> = ({ product }) => {
           </button>
         </div>
       </div>
-      <Link 
-        to={localizePath(`/product/${product.id}`)}
-        className="mt-8 py-4 px-6 bg-gray-50 rounded-2xl text-center text-sm font-black text-gray-900 hover:bg-gray-100 transition-all border border-gray-100 flex items-center justify-center space-x-2 group/link"
-      >
-        <span>{t('shop', 'viewDetails')}</span>
-        <ArrowRight size={16} className="transition-transform group-hover/link:translate-x-1" />
-      </Link>
+      <div className="mt-6 flex flex-col gap-3">
+        {product.amazonUrl && (
+          <AmazonButton
+            href={product.amazonUrl}
+            prefix={t('shop', 'buyOn')}
+            ariaLabel={`${t('shop', 'buyOnAmazon')}: ${localized.name || product.name}`}
+          />
+        )}
+        <Link 
+          to={localizePath(`/product/${product.id}`)}
+          className="py-4 px-6 bg-gray-50 rounded-2xl text-center text-sm font-black text-gray-900 hover:bg-gray-100 transition-all border border-gray-100 flex items-center justify-center space-x-2 group/link"
+        >
+          <span>{t('shop', 'viewDetails')}</span>
+          <ArrowRight size={16} className="transition-transform group-hover/link:translate-x-1" />
+        </Link>
+      </div>
     </div>
   );
 };

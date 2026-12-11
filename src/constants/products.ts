@@ -91,6 +91,7 @@ export const PRODUCTS: Product[] = [
     images: ['https://lh3.googleusercontent.com/d/1KMkk7zFMkMXXF40zllqPNOZASgT39GRd','https://lh3.googleusercontent.com/d/1KcXcueso79ZggaU56NJhBGVKBHIsaEq-','https://lh3.googleusercontent.com/d/1NfFbTgcWGdzgcyb_fc0IExdDXzyLzvSF'],
     isPopular: true,
     video: 'foqUSgzAme0',
+    amazonUrl: 'https://amzn.eu/d/0hy9MjF0',
     reviews: []
   },
   {
@@ -102,6 +103,7 @@ export const PRODUCTS: Product[] = [
     image: 'https://lh3.googleusercontent.com/d/12dbFsmeQOr3HmTM4CZB375zZv2JxXVSW',
     images: ['https://lh3.googleusercontent.com/d/12dbFsmeQOr3HmTM4CZB375zZv2JxXVSW','https://lh3.googleusercontent.com/d/1K-MbpiZx5TxdTk8ikWI-WSNe6DnG4SQY','https://lh3.googleusercontent.com/d/1BO2haOVqWQKpEwulBThN2emXMmtBq-qU'],
     video: 'foqUSgzAme0',
+    amazonUrl: 'https://amzn.eu/d/0cvOxpuY',
     reviews: []
   }
 ];

@@ -40,7 +40,8 @@ const ORGANIZATION_SCHEMA = {
   sameAs: [
     'https://x.com/QrSortable',
     'https://www.facebook.com/share/14iQCiz7hCH/',
-    'https://www.instagram.com/qrsortable2026/',
+    'https://www.instagram.com/QRSORTABLE/',
+    'https://www.youtube.com/@QrSortable',
     'https://www.linkedin.com/company/135935143/admin/dashboard/'
   ]
 };

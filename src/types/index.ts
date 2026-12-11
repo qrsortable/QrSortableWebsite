@@ -34,6 +34,7 @@ export interface Product {
   isPopular?: boolean;
   reviews?: Review[];
   video?: string;
+  amazonUrl?: string;
   isDigital?: boolean;
   generatorConfig?: GeneratorOrderConfig;
 }

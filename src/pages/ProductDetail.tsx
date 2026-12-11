@@ -9,6 +9,7 @@ import { PRODUCTS, PRODUCT_TRANSLATIONS } from '../constants/products';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { StarRating } from '../components/StarRating';
+import { AmazonButton } from '../components/AmazonButton';
 import { FeedbackSection } from '../components/FeedbackSection';
 
 export const ProductDetail: React.FC = () => {
@@ -188,13 +189,21 @@ export const ProductDetail: React.FC = () => {
                </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-6">
+            <div className="flex flex-col sm:flex-row gap-4">
                <button 
                  onClick={() => addToCart(product)}
                  className="flex-1 bg-black text-white py-6 px-10 rounded-2xl font-black text-2xl hover:bg-[#FDB623] hover:text-black transition-all shadow-xl active:scale-95 flex items-center justify-center group"
                >
                  <ShoppingCart className="mr-4 h-7 w-7 group-hover:scale-110 transition-transform" /> {t('shop', 'addToCart')}
                </button>
+               {product.amazonUrl && (
+                 <AmazonButton
+                   href={product.amazonUrl}
+                   prefix={t('shop', 'buyOn')}
+                   ariaLabel={`${t('shop', 'buyOnAmazon')}: ${localized.name || product.name}`}
+                   variant="detail"
+                 />
+               )}
             </div>
           </div>
         </div>
